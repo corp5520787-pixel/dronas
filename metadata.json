@@ -1,0 +1,6 @@
+{
+  "name": "DRONAS",
+  "description": "Landing page cinematográfica interactiva para DRONAS, empresa de drones de exploración aérea, diseñada con estética ultra-premium y efecto Liquid Glass.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
